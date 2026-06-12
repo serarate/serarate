@@ -22,12 +22,6 @@ I love the charm of older handheld games: stylized 3D graphics, simple but memor
 - Character-driven stories
 - Stylized 3D art
 
-## .☘︎ ݁˖ Current Projects
-
-### Disgaea inspired Visual Novel
-
-### Disgaea inspired Incremental Game
-
 ## ⋆˙⟡ Tools I Use
 
 ### Game Development
@@ -48,14 +42,7 @@ I love the charm of older handheld games: stylized 3D graphics, simple but memor
 ### Development
 - GitHub
 - Rider
-
-## ⭑.ᐟ Goals
-
-- Create games that capture the feeling of the PSP era.
-- Improve my 3D art and video/photo editing skills.
-- Finish and release my current game projects.
-- Build a portfolio of unique retro-inspired games and assets.
-
+  
 ---
 
 > "Prinny, can I really make a game out of this?"
